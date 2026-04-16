@@ -14,9 +14,7 @@ Simple real-time AI assistant that listens to microphone input, transcribes spee
 ---
 
 ## 🧠 How it works
-
-Microphone → Speech Recognition → Translation → Output
-
+Microphone → Energy detection → Phrase buffering → Whisper STT → Translation
 ---
 
 ## ⚙️ Tech Stack
