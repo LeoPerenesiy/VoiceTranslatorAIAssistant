@@ -31,3 +31,5 @@ Microphone → Energy detection → Phrase buffering → Whisper STT → Transla
 
 ```bash
 python3 -m pip install sounddevice numpy faster-whisper deep-translator
+source .venv/bin/activate
+python run.py
